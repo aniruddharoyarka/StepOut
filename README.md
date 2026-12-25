@@ -10,7 +10,7 @@ StepOut is a location-based platform that helps people discover what's happening
 |---|---|---|---|
 | 00724105101132 | Aniruddha Roy Arka | aniruddharoyarka2@gmail.com | Lead |
 | 00724105101124 | Ushriba Rahman | ushribarahman@gmail.com | Front-end Developer |
-| 00724105101113 | Samauzzaman Zayed | `EMAIL_3` | Back-end Developer |
+| 00724105101113 | Samauzzaman Zayed | samauzzaman.jayed@gmail.com | Back-end Developer |
  
 ## Project Overview
  
